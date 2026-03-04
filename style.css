@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Cabin:ital,wght@0,400..700;1,400..700&family=Chocolate+Classical+Sans&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Luckiest+Guy&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Pacifico&family=Protest+Strike&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(3d-cross-with-neon-lights.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.box{
+    display: flex;
+    border: none;
+    margin: 100px auto;
+    flex-direction: column;
+    text-align: center;
+    width: fit-content;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 2px 2px 2px 2px  black;
+    font-family: inter;
+    background: rgb(22, 28, 46);
+    color: #fff;
+}
+.box button{
+    margin-top: 50px;
+    border-radius: 20px;
+    height: 40px;
+    font-size: 20px;
+    transform: translateY(-9px);
+    box-shadow: 4px 4px 4px rgb(17, 17, 17);
+    transition: 0.001s;
+    font-family: inter;
+    background: linear-gradient(130deg, rgb(31, 103, 196), rgb(18, 72, 166));
+    color: #fff;
+    border: none;
+}
+.box button:active{
+    transform: translateY(0px);
+}
+.box p{
+    margin-top: 50px;
+    font-size: 20px;
+    flex-wrap: wrap;
+    max-width: 400px;
+    font-weight: bold;
+    font-family: inter;
+}
+.box h6{
+    margin-top: 20px;
+    font-family: inter;
+}
+@media(max-width: 500px){
+    .box{
+        margin: 100 auto;
+        scale: 0.7;
+        align-items: center;
+        overflow-y: hidden;
+    }
+    .box button{
+        width: 300px;
+    }
+}
