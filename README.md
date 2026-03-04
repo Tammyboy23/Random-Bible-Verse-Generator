@@ -24,7 +24,7 @@ Built with HTML, CSS, and JavaScript (or React).
 Add your deployed link here:
 
 ```
-https://your-live-link.com
+https://random-verse-bible.netlify.app/
 ```
 
 ---
